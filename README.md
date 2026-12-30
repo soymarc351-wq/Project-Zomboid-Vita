@@ -36,16 +36,8 @@ El objetivo es adaptar la experiencia de supervivencia, exploración e interacci
 3. Abre VitaShell.
 4. Localiza el archivo VPK.
 5. Presiona X para instalarlo.
-
-### Paso 2. Preparar los datos
-
-1. Descarga el código fuente del repositorio.
-2. Ejecuta `compilar_data_gui.bat` en Windows.
-3. Selecciona manualmente la carpeta de instalación de Project Zomboid de Steam.
-4. Selecciona la carpeta SD/Azahar si dispones de ella.
-5. Selecciona una carpeta de salida.
-6. Pulsa **Verificar rutas**.
-7. Pulsa **Compilar datos** y espera a que termine.
+  
+descarga el date en https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk
 
 ### Paso 3. Copiar los datos a PS Vita
 
