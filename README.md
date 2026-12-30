@@ -26,8 +26,7 @@ El objetivo es adaptar la experiencia de supervivencia, exploración e interacci
 - PlayStation Vita con HENkaku o Ensō.
 - VitaShell instalado.
 - Espacio disponible en la tarjeta de memoria.
-- Ordenador con Windows para preparar los datos.
-- Copia legítima de Project Zomboid Build 41 para PC.
+
 
 ### Paso 1. Instalar el juego
 
@@ -37,7 +36,7 @@ El objetivo es adaptar la experiencia de supervivencia, exploración e interacci
 4. Localiza el archivo VPK.
 5. Presiona X para instalarlo.
   
-descarga el date en https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk
+descarga el data en https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk
 
 ### Paso 3. Copiar los datos a PS Vita
 
