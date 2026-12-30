@@ -38,7 +38,7 @@ El objetivo es adaptar la experiencia de supervivencia, exploración e interacci
   
 descarga el data en https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk
 
-### Paso 3. Copiar los datos a PS Vita
+### Paso 2. Copiar los datos a PS Vita
 
 Copia el contenido generado a:
 
@@ -46,7 +46,7 @@ Copia el contenido generado a:
 
 La estructura debe contener los recursos necesarios, incluyendo `world12`, `assets`, `actors25.pzh` y los archivos de mapa disponibles.
 
-### Paso 4. Ejecutar
+### Paso 3. Ejecutar
 
 Regresa al LiveArea y abre Project Zomboid Vita.
 
