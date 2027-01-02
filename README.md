@@ -1,222 +1,216 @@
-Project Zomboid Vita
 
-Port nativo experimental de Project Zomboid para PlayStation Vita.
+# Project Zomboid Vita
 
-Project Zomboid Vita es un proyecto independiente que busca llevar Project Zomboid a PlayStation Vita, tomando como base el proyecto "Project Zomboid 3DS" (https://github.com/Nookitlicious/Project-Zomboid-3DS), desarrollado originalmente por Nookitlicious.
+Experimental native port of Project Zomboid for PlayStation Vita.
 
-El desarrollo comenzó ejecutando y adaptando el port de Nintendo 3DS en PS Vita. Esta primera etapa permitió contar con una interfaz y controles propios de la consola, un personaje tridimensional y la representación de objetos equipados, inicialmente limitados a un bate y un hacha, aunque con problemas en sus texturas.
+**Project Zomboid Vita** is an independent project aiming to bring Project Zomboid to PlayStation Vita, based on **Project Zomboid 3DS** (https://github.com/Nookitlicious/Project-Zomboid-3DS), originally developed by Nookitlicious.
 
-A partir de esa base, el proyecto ha evolucionado hacia una adaptación más amplia de los sistemas de juego, renderizado, recursos y mecánicas de supervivencia.
+Development began by running and adapting the Nintendo 3DS port on PS Vita. This initial stage brought a console-native interface and controls, a 3D character, and equipped item rendering—initially limited to a bat and an axe, though with texture issues.
 
-El objetivo es construir una experiencia de Project Zomboid en formato portátil, aprovechando los controles físicos, la pantalla táctil y las capacidades de hardware de PlayStation Vita.
+From that foundation, the project has evolved into a broader adaptation of gameplay systems, rendering, assets, and survival mechanics.
 
-Estado actual del proyecto
+The goal is to build a portable Project Zomboid experience that takes advantage of PlayStation Vita's physical controls, touchscreen, and hardware capabilities.
 
-El port ya cuenta con un prototipo funcional que permite realizar diferentes acciones básicas dentro del entorno del juego.
+---
 
-Características implementadas
+## Current Project Status
 
-- Renderizado mediante libvita2d.
-- Movimiento del personaje.
-- Controles adaptados a PlayStation Vita.
-- Interacción con puertas.
-- Posibilidad de beber agua.
-- Funcionamiento de escaleras.
-- Sistema básico de saqueo (loot).
-- Lectura y utilización de datos externos.
-- Adaptación de recursos de Project Zomboid Build 41.
-- Ejecución de un entorno de juego funcional.
+The port already features a functional prototype that allows performing various basic actions within the game environment.
 
-Desarrollo en curso
+### Implemented Features
+- Rendering via `libvita2d`.
+- Character movement.
+- Controls adapted for PlayStation Vita.
+- Door interaction.
+- Ability to drink water.
+- Working stairs.
+- Basic loot system.
+- External data reading and usage.
+- Adaptation of Project Zomboid Build 41 assets.
+- Functional game environment execution.
 
-- Implementación de modelos 3D del personaje.
-- Integración de esqueletos y huesos para los modelos.
-- Mejoras en la interfaz de usuario.
-- Adaptación de ventanas y menús.
-- Mejoras en el renderizado.
-- Optimización del rendimiento.
-- Adaptación de más sistemas de supervivencia.
+### Ongoing Development
+- Implementation of 3D character models.
+- Skeleton and bone integration for models.
+- User interface improvements.
+- Adaptation of windows and menus.
+- Rendering improvements.
+- Performance optimization.
+- Adaptation of additional survival systems.
 
-Características del proyecto de referencia
+---
 
-El proyecto original de Nintendo 3DS cuenta con una adaptación de diferentes sistemas y elementos de Project Zomboid. Estas características sirven como referencia para estudiar qué sistemas pueden trasladarse o reconstruirse en la versión de PS Vita.
+## Reference Project Features
 
-Gráficos y renderizado
+The original Nintendo 3DS project adapts various systems and elements from Project Zomboid. These features serve as a reference to study which systems can be ported or rebuilt in the PS Vita version.
 
-- Zombis tridimensionales.
-- Objetos representados en el suelo.
-- Árboles y rocas procedentes de recursos de Build 42.
-- Ciclo de día y noche.
-- Iluminación nocturna.
-- Lluvia y nieve.
-- Charcos y efectos ambientales.
-- Ropa visible en los personajes.
-- Animaciones basadas en Build 42.
-- Fuentes similares a la versión de PC.
-- Mayor rango de zoom.
+### Graphics & Rendering
+- 3D zombies.
+- Ground-rendered items.
+- Trees and rocks from Build 42 assets.
+- Day and night cycle.
+- Nighttime lighting.
+- Rain and snow.
+- Puddles and environmental effects.
+- Visible clothing on characters.
+- Build 42-based animations.
+- PC-like fonts.
+- Extended zoom range.
 
-Interfaz y menús
+### Interface & Menus
+- Main menu.
+- PC-style windows.
+- Pause menu.
+- Map with notes and drawing support.
+- Progressive map discovery.
+- Support for eight languages.
+- Multiple save slots system.
 
-- Menú principal.
-- Ventanas con estilo similar a PC.
-- Menú de pausa.
-- Mapa con notas y posibilidad de dibujar.
-- Descubrimiento progresivo del mapa.
-- Soporte para ocho idiomas.
-- Sistema de múltiples partidas guardadas.
+### Character System
+- Professions.
+- Positive and negative traits.
+- Skills.
+- Moodles and character states.
+- Wounds.
+- Infection.
+- Burns.
+- Perishable food.
+- Ability to sit and sleep.
 
-Sistema de personajes
+### Combat
+- Various melee weapons.
+- Firearms.
+- M16 burst fire.
+- Molotov cocktails and explosives.
+- Fire system.
+- Sledgehammer usage.
 
-- Profesiones.
-- Rasgos positivos y negativos.
-- Habilidades.
-- Moodles y estados del personaje.
-- Heridas.
-- Infección.
-- Quemaduras.
-- Comida perecedera.
-- Posibilidad de sentarse y dormir.
+### Zombies
+- Horde spawning.
+- AI improvements.
+- Zombies capable of damaging vehicles.
+- Graves and corpses.
 
-Combate
+### Vehicles
+- Different vehicle types.
+- Trailers.
+- Key system.
+- Hotwiring.
+- Mechanics and repair.
+- Trunks.
+- Sirens.
+- Individual part damage.
+- Limited fuel.
+- Pushing vehicles with other vehicles.
 
-- Diferentes armas cuerpo a cuerpo.
-- Armas de fuego.
-- Disparo en ráfaga con M16.
-- Cócteles molotov y explosivos.
-- Sistema de fuego.
-- Uso de almádena.
+### World & Environment
+- Loot based on furniture and building type.
+- Breakable store windows.
+- TVs and radios.
+- World events.
+- Weather system.
+- Power shutoff.
+- Water shutoff.
 
-Zombis
+### Survival
+- Building.
+- Rainwater collection.
+- Foraging.
+- Fishing.
+- Net fishing.
+- Farming.
+- Fertilizer usage.
+- Crop diseases/pests.
+- Campfires.
+- Tent building.
+- Animals.
 
-- Generación de hordas.
-- Mejoras en la inteligencia artificial.
-- Zombis capaces de dañar vehículos.
-- Fosas y cadáveres.
+### Sandbox Mode
+- God mode.
+- Item spawning.
+- Unlimited building tools.
 
-Vehículos
+> **Note:** These features correspond to the reference project and the systems being studied or adapted. They do not represent a list of features currently available in the PS Vita port.
 
-- Diferentes tipos de vehículos.
-- Remolques.
-- Sistema de llaves.
-- Puenteo de vehículos.
-- Mecánica y reparación.
-- Maleteros.
-- Sirenas.
-- Daños individuales por piezas.
-- Combustible limitado.
-- Posibilidad de empujar vehículos con otros.
+---
 
-Mundo y entorno
+## Data & Compatibility
 
-- Loot dependiendo del tipo de mueble y establecimiento.
-- Ventanales que pueden romperse.
-- Televisores y radios.
-- Eventos del mundo.
-- Sistema meteorológico.
-- Cortes de electricidad.
-- Cortes de suministro de agua.
+The project uses Project Zomboid assets—primarily from **Build 41**—and is currently in the process of adapting game data and structures.
 
-Supervivencia
+Assets must be prepared using conversion tools so they can be used on PlayStation Vita.
 
-- Construcción.
-- Recolección de agua de lluvia.
-- Búsqueda de recursos.
-- Pesca.
-- Pesca con redes.
-- Agricultura.
-- Uso de fertilizantes.
-- Plagas en cultivos.
-- Fogatas.
-- Construcción de tiendas de campaña.
-- Animales.
+### DATA Download
+- [Download Project Zomboid Vita DATA (Google Drive)](https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk)
 
-Modo Sandbox
+### File Location
+Data files must be placed in:
+`ux0:data/zomboidvita/`
 
-- Modo Dios.
-- Generación y obtención de objetos.
-- Herramientas de construcción ilimitada.
+Included resources:
+- `world12`
+- `assets`
+- `actors25.pzh`
+- Available map files.
+- Other resources required for execution.
 
-Nota: estas características corresponden a la referencia y a los sistemas que se busca estudiar o adaptar. No representan una lista de funciones actualmente disponibles en el port de PS Vita.
+---
 
-Datos y compatibilidad
+## Installation
 
-El proyecto utiliza recursos de Project Zomboid, principalmente de Build 41, y se encuentra en proceso de adaptación de datos y estructuras del juego.
+### Requirements
+- PlayStation Vita with **HENkaku** or **Ensō**.
+- **VitaShell**.
+- Free space on your memory card.
+- `zomboidvita.vpk` file.
+- DATA prepared for the port.
 
-Los recursos deben prepararse mediante herramientas de conversión para que puedan utilizarse en el entorno de PlayStation Vita.
+### Step 1. Install the VPK
+1. Download `zomboidvita.vpk`.
+2. Transfer it to your PS Vita via USB or FTP.
+3. Open **VitaShell**.
+4. Locate the file.
+5. Press **X** to install it.
 
-Descarga del DATA
+### Step 2. Copy the Data
+1. Download the DATA files.
+2. Extract the files if they are compressed.
+3. Copy the resources to `ux0:data/zomboidvita/`.
+4. Make sure the folder structure is preserved.
 
-"Descargar Project Zomboid Vita DATA (Google Drive)" (https://drive.google.com/file/d/1NgTBKI6FI_pOvkFBlJIh7MHZ4o2Poqqe/view?usp=drivesdk)
+### Step 3. Launch
+Return to the LiveArea and open **Project Zomboid Vita**.
 
-Ubicación de los archivos
+> **Important:** Installing the VPK does not automatically install all external data files.
 
-Los datos deben colocarse en:
+---
 
-"ux0:data/zomboidvita/"
+## Upcoming Goals
 
-Entre los recursos utilizados se encuentran:
+The next stages of development focus on:
+1. Finishing the integration of 3D character models and their skeletons.
+2. Improving the interface to make it more comfortable and functional.
+3. Continuing the development of interaction systems.
+4. Improving rendering and world representation.
+5. Progressively expanding survival mechanics.
+6. Investigating the adaptation of additional systems from the original project.
 
-- "world12"
-- "assets"
-- "actors25.pzh"
-- Archivos de mapas disponibles.
-- Otros recursos necesarios para la ejecución.
+---
 
-Instalación
+## Credits & Acknowledgments
+- **Nookitlicious:** Creator of the original *Project Zomboid 3DS* project, used as the basis for this adaptation.
+- **The Indie Stone:** Developers of *Project Zomboid* and owners of its original assets.
+- **devkitPro / VitaSDK:** Development tools for PlayStation Vita.
+- **libvita2d:** Graphics library used for rendering.
 
-Requisitos
+*Project Zomboid Vita* is an independent adaptation and is not officially affiliated with The Indie Stone.
 
-- PlayStation Vita con HENkaku o Ensō.
-- VitaShell.
-- Espacio disponible en la tarjeta de memoria.
-- Archivo "zomboidvita.vpk".
-- DATA preparado para el port.
+---
 
-Paso 1. Instalar el VPK
+## Legal Notice
 
-1. Descarga "zomboidvita.vpk".
-2. Transfiérelo a tu PS Vita mediante USB o FTP.
-3. Abre VitaShell.
-4. Localiza el archivo.
-5. Presiona X para instalarlo.
+*Project Zomboid* is the property of **The Indie Stone**.
 
-Paso 2. Copiar los datos
+This project is not intended to distribute commercial copies of the game or appropriate its original assets. Each user must provide their own legally obtained game files.
 
-1. Descarga el DATA.
-2. Extrae los archivos si están comprimidos.
-3. Copia los recursos a "ux0:data/zomboidvita/".
-4. Comprueba que se conserve la estructura de carpetas.
-
-Paso 3. Ejecutar
-
-Regresa al LiveArea y abre Project Zomboid Vita.
-
-Importante: instalar el VPK no instala automáticamente todos los datos externos.
-
-Próximos objetivos
-
-Las siguientes etapas de desarrollo se centran en:
-
-1. Terminar la integración de modelos 3D del personaje y sus esqueletos.
-2. Mejorar la interfaz para hacerla más cómoda y funcional.
-3. Seguir desarrollando los sistemas de interacción.
-4. Mejorar el renderizado y la representación del mundo.
-5. Ampliar progresivamente las mecánicas de supervivencia.
-6. Investigar la adaptación de sistemas adicionales del proyecto original.
-
-Créditos y agradecimientos
-
-- Nookitlicious: creador del proyecto original Project Zomboid 3DS, utilizado como base de esta adaptación.
-- The Indie Stone: desarrolladores de Project Zomboid y propietarios de sus recursos originales.
-- devkitPro / VitaSDK: herramientas de desarrollo para PlayStation Vita.
-- libvita2d: biblioteca gráfica utilizada para el renderizado.
-
-Project Zomboid Vita es una adaptación independiente y no está afiliado oficialmente con The Indie Stone.
-
-Aviso legal
-
-Project Zomboid es propiedad de The Indie Stone.
-
-Este proyecto no pretende distribuir copias comerciales del juego ni apropiarse de sus recursos originales. Cada usuario debe proporcionar sus propios archivos del juego obtenidos legalmente.
-
-Las contribuciones, reportes de errores y sugerencias son bienvenidos.
+Contributions, bug reports, and suggestions are welcome!
